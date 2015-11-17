@@ -7,3 +7,7 @@ My plan is to:
 The big part is how to represent the essentially toggleable modifier keys (M*) which are almost similar to sticky keys except they remain active indefinitely until another is pressed.
 
 Initial approach is the send extra key input when G# are pressed, but I am not sure if that is best approach. See usage or "Rough design document" for details.
+
+## patches
+
+* http://www.spinics.net/lists/linux-usb/msg132643.html
