@@ -10,4 +10,4 @@ Initial approach is the send extra key input when G# are pressed, but I am not s
 
 ## patches
 
-* http://www.spinics.net/lists/linux-usb/msg132643.html
+* [HID: usbhid: add Logitech G710+ keyboard quirk NOGET](http://www.spinics.net/lists/linux-usb/msg132643.html)
